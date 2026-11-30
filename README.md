@@ -1,30 +1,85 @@
 # Binary Ninja Extensions
 
-A collection of open-source extensions for [Binary Ninja](https://binary.ninja/).
+A suite of 40 open-source **Binary Ninja extensions** (plugins) for reverse engineering and binary analysis, written by Kazuma Matsumoto. Every extension lives in its own repository, is independently installable, and is released under the MIT License.
 
-Every extension is independently installable via the **Extension Manager** (`Plugins > Manage Extensions`) or from its own repository. All extensions are pure Python, tested on Python 3.10–3.14, and work on Windows, macOS and Linux.
+## Install
+
+Install any extension from the Binary Ninja **Extension Manager** (`Plugins > Manage Extensions`), or clone its repository into your Binary Ninja user plugins folder.
 
 ## Extensions
 
-### Malware Analysis
+### API, Hash and Symbol Resolution
 
-| Extension | Description |
-|-----------|-------------|
-| [HashForge](https://github.com/y637F9QQ2x/hashforge) | Offline API-hash resolver (ROR13, CRC32, djb2, FNV, Murmur, 40+ algorithms) with inline ConstantRenderer, parametric hunting, XOR/seed solvers and custom algorithm DSL |
-| [Anti-Analysis Seeker](https://github.com/y637F9QQ2x/anti-analysis-seeker) | Static detection of anti-debug, anti-VM and anti-sandbox checks |
-| [IOC Harvester](https://github.com/y637F9QQ2x/ioc-harvester) | IOC extraction and validation with STIX 2.1 export and integer-to-IP ConstantRenderer |
-| [Windows Syscall Resolver](https://github.com/y637F9QQ2x/syscall-resolver) | Detect and name direct/indirect NT syscall stubs with per-build SSN tables |
+- [HashForge](https://github.com/y637F9QQ2x/hashforge) - Offline API-hash resolver with inline constant rendering
+- [API Typer](https://github.com/y637F9QQ2x/api-typer) - Name and type runtime-resolved APIs automatically
+- [Windows Syscall Resolver](https://github.com/y637F9QQ2x/syscall-resolver) - Resolve direct and indirect NT syscalls by build
+- [Ordinal Resolver](https://github.com/y637F9QQ2x/ordinal-resolver) - Resolve PE ordinal imports to names and types
+- [COM GUID Resolver](https://github.com/y637F9QQ2x/com-guid-resolver) - Name COM GUIDs and type COM interface pointers
 
-### Binary Patching
+### Library and Function Identification
 
-| Extension | Description |
-|-----------|-------------|
-| [Patch Ledger](https://github.com/y637F9QQ2x/patch-ledger) | Track, group, toggle and revert byte patches with IPS/IPS32/DIF/x64dbg/.1337/JSON import and export |
+- [FLIRT Loader](https://github.com/y637F9QQ2x/flirt-loader) - Apply IDA FLIRT signatures in Binary Ninja
+- [Library Fingerprint](https://github.com/y637F9QQ2x/lib-fingerprint) - Detect statically linked libraries and their versions, with SBOM export
+- [Go Metadata Recovery](https://github.com/y637F9QQ2x/go-recover) - Recover Go function names, types and build info
+- [Legacy Demangler](https://github.com/y637F9QQ2x/legacy-demangler) - Demangles Borland, Delphi, Watcom, CodeWarrior and GNU v2 C++ symbol names
+- [Magic Strings Namer](https://github.com/y637F9QQ2x/magic-strings) - Name functions from debug and log strings
+- [Main Finder](https://github.com/y637F9QQ2x/entry-finder) - Find main, WinMain, DllMain and DriverEntry
+- [Symbol Exporter](https://github.com/y637F9QQ2x/symbol-exporter) - Export names and types as ELF/DWARF symbols
 
-## Author
+### Strings and Indicators
 
-Kazuma Matsumoto
+- [String Decoder](https://github.com/y637F9QQ2x/string-decoder) - Decrypt strings with built-in and custom ciphers
+- [String Recognizers](https://github.com/y637F9QQ2x/string-recognizers) - Finds Delphi, BSTR, UNICODE_STRING, std::string and stack strings, also in HLIL
+- [IOC Harvester](https://github.com/y637F9QQ2x/ioc-harvester) - Extract and validate IOCs from binary strings
+
+### Control Flow, Exceptions and Dataflow
+
+- [Exception Flow](https://github.com/y637F9QQ2x/exception-flow) - Recover SEH, MSVC C++ EH and DWARF/LSDA exception handlers (x86, x64, ARM)
+- [Call Paths](https://github.com/y637F9QQ2x/call-paths) - Finds bounded call paths between functions
+- [Dataflow Labels](https://github.com/y637F9QQ2x/dataflow-labels) - User-defined taint propagation over SSA
+- [IL Rewrite Rules](https://github.com/y637F9QQ2x/il-rewrite-rules) - User-defined MLIL simplification rules
+- [Boilerplate Hider](https://github.com/y637F9QQ2x/boilerplate-hider) - Hide stack-cookie, canary, CFG-check and stack-probe lines in HLIL
+
+### Types, Structures and Naming
+
+- [NT Native Types](https://github.com/y637F9QQ2x/nt-types) - Windows PEB/TEB/PE header types, ntdll prototypes and FS/GS access annotation
+- [Struct Merge](https://github.com/y637F9QQ2x/struct-merge) - Merge duplicate structs with conflict resolution
+- [Quick Rename](https://github.com/y637F9QQ2x/quick-rename) - Deterministic rule-based variable naming
+
+### Search, Coverage and Navigation
+
+- [Deep Search](https://github.com/y637F9QQ2x/deep-search) - Hex, YARA, regex, text, integer and IL/Pseudo C search with clickable reports
+- [Xref Inspector](https://github.com/y637F9QQ2x/xref-inspector) - Cross-references classified by access type
+- [Coverage Explorer](https://github.com/y637F9QQ2x/coverage-explorer) - Code coverage overlay with set algebra
+- [Byte Atlas](https://github.com/y637F9QQ2x/byte-atlas) - Hilbert curve and entropy binary visualization
+
+### Packers, Containers and PE Recovery
+
+- [UPX Unpacker](https://github.com/y637F9QQ2x/upx-unpacker) - Unpack UPX-packed PE and ELF binaries
+- [PE Rebuilder](https://github.com/y637F9QQ2x/pe-rebuilder) - Rebuild a PE file from a memory dump using its IAT
+- [PE Anomaly Triage](https://github.com/y637F9QQ2x/pe-triage) - Packer and compiler detection with anomaly scoring
+- [Container Formats Pack](https://github.com/y637F9QQ2x/container-pack) - Identifies and extracts entries from archive, firmware and installer containers
+
+### Anti-Analysis, Drivers and Heap
+
+- [Anti-Analysis Seeker](https://github.com/y637F9QQ2x/anti-analysis-seeker) - Detect anti-debug, anti-VM and anti-sandbox checks
+- [Driver Triage](https://github.com/y637F9QQ2x/driver-triage) - Recovers WDM/KMDF dispatch routines and IOCTL codes and flags IOCTL risks
+- [Heap Lens](https://github.com/y637F9QQ2x/heap-lens) - glibc heap analyzer: chunks, arenas, tcache, free lists and corruption checks
+
+### Patching, Productivity and Workflow
+
+- [Patch Ledger](https://github.com/y637F9QQ2x/patch-ledger) - Track, group, toggle and export byte patches
+- [Quick Actions](https://github.com/y637F9QQ2x/quick-actions) - Cycle constant displays, edit constants, step through variable uses
+- [Work List](https://github.com/y637F9QQ2x/work-list) - Structured analysis TODO tracker in BNDB
+- [Autosave](https://github.com/y637F9QQ2x/autosave) - Periodic database autosave with rolling backups
+- [Log Timeline](https://github.com/y637F9QQ2x/log-timeline) - Timestamped filterable log console
+
+### Plugin Authoring
+
+- [Author Devkit](https://github.com/y637F9QQ2x/plugin-devkit) - Lints plugin.json and READMEs, checks releases, scaffolds tested plugins
 
 ## License
 
 Each extension is independently licensed under the MIT License.
+
+Copyright (c) 2026 Kazuma Matsumoto
