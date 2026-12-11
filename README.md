@@ -1,6 +1,6 @@
 # Binary Ninja Extensions
 
-A suite of 40 open-source **Binary Ninja extensions** (plugins) for reverse engineering and binary analysis, written by Kazuma Matsumoto. Every extension lives in its own repository, is independently installable, and is released under the MIT License.
+A suite of 46 open-source **Binary Ninja extensions** (plugins) for reverse engineering and binary analysis. Every extension lives in its own repository, is independently installable, and is released under the MIT License.
 
 ## Install
 
@@ -21,6 +21,7 @@ Install any extension from the Binary Ninja **Extension Manager** (`Plugins > Ma
 - [FLIRT Loader](https://github.com/y637F9QQ2x/flirt-loader) - Apply IDA FLIRT signatures in Binary Ninja
 - [Library Fingerprint](https://github.com/y637F9QQ2x/lib-fingerprint) - Detect statically linked libraries and their versions, with SBOM export
 - [Go Metadata Recovery](https://github.com/y637F9QQ2x/go-recover) - Recover Go function names, types and build info
+- [Nim Recover](https://github.com/y637F9QQ2x/nim-recover) - Detect Nim binaries and recover demangled names, string literals, RTTI type names and per-package components
 - [Legacy Demangler](https://github.com/y637F9QQ2x/legacy-demangler) - Demangles Borland, Delphi, Watcom, CodeWarrior and GNU v2 C++ symbol names
 - [Magic Strings Namer](https://github.com/y637F9QQ2x/magic-strings) - Name functions from debug and log strings
 - [Main Finder](https://github.com/y637F9QQ2x/entry-finder) - Find main, WinMain, DllMain and DriverEntry
@@ -31,6 +32,7 @@ Install any extension from the Binary Ninja **Extension Manager** (`Plugins > Ma
 - [String Decoder](https://github.com/y637F9QQ2x/string-decoder) - Decrypt strings with built-in and custom ciphers
 - [String Recognizers](https://github.com/y637F9QQ2x/string-recognizers) - Finds Delphi, BSTR, UNICODE_STRING, std::string and stack strings, also in HLIL
 - [IOC Harvester](https://github.com/y637F9QQ2x/ioc-harvester) - Extract and validate IOCs from binary strings
+- [Network Order Constants](https://github.com/y637F9QQ2x/net-order) - Render network-byte-order constants as htons()/htonl()/inet_addr() via a type-driven ConstantRenderer
 
 ### Control Flow, Exceptions and Dataflow
 
@@ -45,12 +47,16 @@ Install any extension from the Binary Ninja **Extension Manager** (`Plugins > Ma
 - [NT Native Types](https://github.com/y637F9QQ2x/nt-types) - Windows PEB/TEB/PE header types, ntdll prototypes and FS/GS access annotation
 - [Struct Merge](https://github.com/y637F9QQ2x/struct-merge) - Merge duplicate structs with conflict resolution
 - [Quick Rename](https://github.com/y637F9QQ2x/quick-rename) - Deterministic rule-based variable naming
+- [Enum Forge](https://github.com/y637F9QQ2x/enum-forge) - Synthesize and apply an enum from the constants a variable is switched, compared, bit-tested or assigned
+- [Qt Metadata Recovery](https://github.com/y637F9QQ2x/qt-meta) - Recover Qt moc metadata (classes, signals, slots, properties, enums) from Qt5/Qt6 binaries without RTTI
+- [Protobuf Descriptor Recovery](https://github.com/y637F9QQ2x/proto-recover) - Recover embedded protobuf descriptors into .proto files and label the generated tables and message code
 
 ### Search, Coverage and Navigation
 
 - [Deep Search](https://github.com/y637F9QQ2x/deep-search) - Hex, YARA, regex, text, integer and IL/Pseudo C search with clickable reports
 - [Xref Inspector](https://github.com/y637F9QQ2x/xref-inspector) - Cross-references classified by access type
 - [Coverage Explorer](https://github.com/y637F9QQ2x/coverage-explorer) - Code coverage overlay with set algebra
+- [Tenet Trace Explorer](https://github.com/y637F9QQ2x/trace-replay) - Load and explore Tenet-format execution traces: timeline, register/memory state, prev/next memory access
 - [Byte Atlas](https://github.com/y637F9QQ2x/byte-atlas) - Hilbert curve and entropy binary visualization
 
 ### Packers, Containers and PE Recovery
