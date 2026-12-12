@@ -22,7 +22,7 @@ Install any extension from the Binary Ninja **Extension Manager** (`Plugins > Ma
 - [Library Fingerprint](https://github.com/y637F9QQ2x/lib-fingerprint) - Detect statically linked libraries and their versions, with SBOM export
 - [Go Metadata Recovery](https://github.com/y637F9QQ2x/go-recover) - Recover Go function names, types and build info
 - [Nim Recover](https://github.com/y637F9QQ2x/nim-recover) - Detect Nim binaries and recover demangled names, string literals, RTTI type names and per-package components
-- [Legacy Demangler](https://github.com/y637F9QQ2x/legacy-demangler) - Demangles Borland, Delphi, Watcom, CodeWarrior and GNU v2 C++ symbol names
+- [Legacy Demangler](https://github.com/y637F9QQ2x/legacy-demangler) - Demangles Borland, Delphi and CodeWarrior C++ symbol names
 - [Magic Strings Namer](https://github.com/y637F9QQ2x/magic-strings) - Name functions from debug and log strings
 - [Main Finder](https://github.com/y637F9QQ2x/entry-finder) - Find main, WinMain, DllMain and DriverEntry
 - [Symbol Exporter](https://github.com/y637F9QQ2x/symbol-exporter) - Export names and types as ELF/DWARF symbols
@@ -63,7 +63,7 @@ Install any extension from the Binary Ninja **Extension Manager** (`Plugins > Ma
 
 - [UPX Unpacker](https://github.com/y637F9QQ2x/upx-unpacker) - Unpack UPX-packed PE and ELF binaries
 - [PE Rebuilder](https://github.com/y637F9QQ2x/pe-rebuilder) - Rebuild a PE file from a memory dump using its IAT
-- [PE Anomaly Triage](https://github.com/y637F9QQ2x/pe-triage) - Packer and compiler detection with anomaly scoring
+- [PE Anomaly Triage](https://github.com/y637F9QQ2x/pe-triage) - PE anomaly scoring and toolchain detection
 - [Container Formats Pack](https://github.com/y637F9QQ2x/container-pack) - Identifies and extracts entries from archive, firmware and installer containers
 
 ### Anti-Analysis, Drivers and Heap
