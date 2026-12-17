@@ -1,6 +1,6 @@
 # Binary Ninja Extensions
 
-A suite of 46 open-source **Binary Ninja extensions** (plugins) for reverse engineering and binary analysis. Every extension lives in its own repository, is independently installable, and is released under the MIT License.
+A suite of 59 open-source **Binary Ninja extensions** (plugins) for reverse engineering and binary analysis. Every extension lives in its own repository, is independently installable, and is released under the MIT License.
 
 ## Install
 
@@ -26,6 +26,10 @@ Install any extension from the Binary Ninja **Extension Manager** (`Plugins > Ma
 - [Magic Strings Namer](https://github.com/y637F9QQ2x/magic-strings) - Name functions from debug and log strings
 - [Main Finder](https://github.com/y637F9QQ2x/entry-finder) - Find main, WinMain, DllMain and DriverEntry
 - [Symbol Exporter](https://github.com/y637F9QQ2x/symbol-exporter) - Export names and types as ELF/DWARF symbols
+- [Symbol Map Import](https://github.com/y637F9QQ2x/map-import) - Import linker maps and text symbol lists
+- [JNI Native Map](https://github.com/y637F9QQ2x/jni-natives) - Map Java native methods to their JNI functions
+- [Function Start Patterns](https://github.com/y637F9QQ2x/func-patterns) - Find function starts with Ghidra bit patterns
+- [Swift Metadata Recover](https://github.com/y637F9QQ2x/swift-recover) - Recover Swift types, fields and conformances
 
 ### Strings and Indicators
 
@@ -33,6 +37,7 @@ Install any extension from the Binary Ninja **Extension Manager** (`Plugins > Ma
 - [String Recognizers](https://github.com/y637F9QQ2x/string-recognizers) - Finds Delphi, BSTR, UNICODE_STRING, std::string and stack strings, also in HLIL
 - [IOC Harvester](https://github.com/y637F9QQ2x/ioc-harvester) - Extract and validate IOCs from binary strings
 - [Network Order Constants](https://github.com/y637F9QQ2x/net-order) - Render network-byte-order constants as htons()/htonl()/inet_addr() via a type-driven ConstantRenderer
+- [Crypto Finder](https://github.com/y637F9QQ2x/crypto-finder) - Find crypto algorithms by their constants
 
 ### Control Flow, Exceptions and Dataflow
 
@@ -41,6 +46,8 @@ Install any extension from the Binary Ninja **Extension Manager** (`Plugins > Ma
 - [Dataflow Labels](https://github.com/y637F9QQ2x/dataflow-labels) - User-defined taint propagation over SSA
 - [IL Rewrite Rules](https://github.com/y637F9QQ2x/il-rewrite-rules) - User-defined MLIL simplification rules
 - [Boilerplate Hider](https://github.com/y637F9QQ2x/boilerplate-hider) - Hide stack-cookie, canary, CFG-check and stack-probe lines in HLIL
+- [Constant Use](https://github.com/y637F9QQ2x/constant-use) - List the values passed to a function parameter
+- [Jump Table Solver](https://github.com/y637F9QQ2x/jumptable-solver) - Specify switch idioms and repair jump tables
 
 ### Types, Structures and Naming
 
@@ -50,6 +57,9 @@ Install any extension from the Binary Ninja **Extension Manager** (`Plugins > Ma
 - [Enum Forge](https://github.com/y637F9QQ2x/enum-forge) - Synthesize and apply an enum from the constants a variable is switched, compared, bit-tested or assigned
 - [Qt Metadata Recovery](https://github.com/y637F9QQ2x/qt-meta) - Recover Qt moc metadata (classes, signals, slots, properties, enums) from Qt5/Qt6 binaries without RTTI
 - [Protobuf Descriptor Recovery](https://github.com/y637F9QQ2x/proto-recover) - Recover embedded protobuf descriptors into .proto files and label the generated tables and message code
+- [BTF Type Import](https://github.com/y637F9QQ2x/btf-import) - Import Linux BTF types, prototypes and variables
+- [Symbolic Constants](https://github.com/y637F9QQ2x/symbolic-constants) - Name constants with #define and enum names
+- [VTable Hunter](https://github.com/y637F9QQ2x/vtable-hunter) - Find and type C++ vtables without RTTI
 
 ### Search, Coverage and Navigation
 
@@ -65,6 +75,9 @@ Install any extension from the Binary Ninja **Extension Manager** (`Plugins > Ma
 - [PE Rebuilder](https://github.com/y637F9QQ2x/pe-rebuilder) - Rebuild a PE file from a memory dump using its IAT
 - [PE Anomaly Triage](https://github.com/y637F9QQ2x/pe-triage) - PE anomaly scoring and toolchain detection
 - [Container Formats Pack](https://github.com/y637F9QQ2x/container-pack) - Identifies and extracts entries from archive, firmware and installer containers
+- [Cortex-M Bring-up](https://github.com/y637F9QQ2x/cortexm-bringup) - Bring up raw Cortex-M firmware images
+- [Kernel Image Loader](https://github.com/y637F9QQ2x/kernel-image-loader) - Load raw Linux kernel images with kallsyms names
+- [RAM Init Recovery](https://github.com/y637F9QQ2x/ram-init-recover) - Rebuild initialized RAM from startup init tables
 
 ### Anti-Analysis, Drivers and Heap
 
