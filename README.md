@@ -1,6 +1,6 @@
 # Binary Ninja Extensions
 
-A suite of 59 open-source **Binary Ninja extensions** (plugins) for reverse engineering and binary analysis. Every extension lives in its own repository, is independently installable, and is released under the MIT License.
+A suite of 83 open-source **Binary Ninja extensions** (plugins) for reverse engineering and binary analysis. Every extension lives in its own repository, is independently installable, and is released under the MIT License.
 
 ## Install
 
@@ -92,6 +92,39 @@ Install any extension from the Binary Ninja **Extension Manager** (`Plugins > Ma
 - [Work List](https://github.com/y637F9QQ2x/work-list) - Structured analysis TODO tracker in BNDB
 - [Autosave](https://github.com/y637F9QQ2x/autosave) - Periodic database autosave with rolling backups
 - [Log Timeline](https://github.com/y637F9QQ2x/log-timeline) - Timestamped filterable log console
+
+### RPC, ALPC and COM
+
+- [ALPC Attribute Mask Trust Audit](https://github.com/y637F9QQ2x/alpc-attribute-mask-trust) - Audit ALPC message-attribute mask trust
+- [Custom ALPC Dispatcher Impersonation Gap](https://github.com/y637F9QQ2x/alpc-custom-dispatcher-impgap) - Per-function impersonation-gap verdict for custom ALPC dispatchers
+- [Coercion Gadget Finder](https://github.com/y637F9QQ2x/coercion-gadget-finder) - Per-opnum RPC forced-authentication coercion-gadget verdict
+- [COM MTA Shared-State Race Finder](https://github.com/y637F9QQ2x/com-mta-race) - Rank thread-unsafe method pairs of a COM coclass
+- [Endpoint And Named-Object Squattability Map](https://github.com/y637F9QQ2x/endpoint-object-squattability) - Map first-writer endpoint and named-object squattability in a Windows binary
+- [NDR Count-Invariant Checker](https://github.com/y637F9QQ2x/ndr-count-invariant) - Flag NDR count and size invariant violations
+- [NDR Union Discriminant Auditor](https://github.com/y637F9QQ2x/ndr-union-discriminant) - Audit NDR union discriminant safety in PE images
+- [RPC Security-Callback Triviality Verdict](https://github.com/y637F9QQ2x/rpc-callback-triviality) - Classify an RPC security callback: always-allow, attribute-blind or real-check
+- [Server Identity Pin Gap](https://github.com/y637F9QQ2x/rpc-dcom-server-identity-pin-gap) - Per-call-site RPC/DCOM client server-identity pin-gap verdict
+- [RPC Interface Inventory](https://github.com/y637F9QQ2x/rpc-interface-inventory) - List RPC server interfaces in PE files
+- [RPC Opnum Range-Gap Finder](https://github.com/y637F9QQ2x/rpc-opnum-range-gap) - Find RPC opnums that escape a callback's range check
+- [RPC Transport Reachability](https://github.com/y637F9QQ2x/rpc-transport-reachability) - Static transport-to-interface RPC exposure matrix
+- [Wire-Identity Trust Flagger](https://github.com/y637F9QQ2x/wire-identity-trust) - Flag authz decisions trusting wire identities
+
+### Kernel, Drivers and IOCTL
+
+- [User-Buffer Double-Fetch Finder](https://github.com/y637F9QQ2x/double-fetch-userbuffer) - Find user-buffer double-fetch (validate-then-reopen) bugs
+- [IOCTL Access-Effect Divergence](https://github.com/y637F9QQ2x/ioctl-access-effect-divergence) - Find IOCTLs whose access is weaker than effect
+- [Access-Mode-Mismatch Pairing](https://github.com/y637F9QQ2x/ioctl-amm-pairing) - Find access-mode-mismatch LPE pairings in drivers
+- [IOCTL State Sequencing](https://github.com/y637F9QQ2x/ioctl-state-sequence) - Find privileged IOCTL handlers reachable with a required gate state unset
+- [Mini-Filter Forced-Access-Check Omission](https://github.com/y637F9QQ2x/minifilter-forced-access) - Find mini-filter forced-access-check omissions
+- [Ob-Handle AccessMode Confusion](https://github.com/y637F9QQ2x/ob-handle-accessmode-confusion) - Find Ob-handle AccessMode KernelMode confusions
+
+### Impersonation, Trust and Confused Deputies
+
+- [Impersonation Discipline Verdict](https://github.com/y637F9QQ2x/impersonation-discipline) - Classify a Windows handler's impersonation: return, level and revert discipline
+- [Registry REG_LINK Confused-Deputy Sites](https://github.com/y637F9QQ2x/registry-reglink-deputy) - Per-site registry REG_LINK confused-deputy verdict
+- [Reparse Redirection Guard Posture](https://github.com/y637F9QQ2x/reparse-redirection-guard-posture) - Map a Windows binary's reparse-follow and Redirection Guard open posture
+- [Security Verdict Discipline](https://github.com/y637F9QQ2x/security-verdict-discipline) - Flag discarded, unbranched or deny-path security-predicate verdicts
+- [Trust-Boundary Provenance Map](https://github.com/y637F9QQ2x/trust-boundary-provenance) - Per-handler input source trust-tier and boundary-read map
 
 ### Plugin Authoring
 
