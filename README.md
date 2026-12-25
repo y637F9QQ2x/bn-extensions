@@ -36,7 +36,7 @@ Extensions listed in the Binary Ninja community catalog install from the Extensi
 - [String Decoder](https://github.com/y637F9QQ2x/string-decoder) - Decrypt strings with built-in and custom ciphers
 - [String Recognizers](https://github.com/y637F9QQ2x/string-recognizers) - Finds Delphi, BSTR, UNICODE_STRING, std::string and stack strings, also in HLIL
 - [IOC Harvester](https://github.com/y637F9QQ2x/ioc-harvester) - Extract and validate IOCs from binary strings
-- [Network Order Constants](https://github.com/y637F9QQ2x/net-order) - Render network-byte-order constants as htons()/htonl()/inet_addr() via a type-driven ConstantRenderer
+- [Network Order Constants](https://github.com/y637F9QQ2x/net-order) - Render network-byte-order integer constants as htons()/htonl()/inet_addr() via a type-driven ConstantRenderer
 - [Crypto Finder](https://github.com/y637F9QQ2x/crypto-finder) - Find crypto algorithms by their constants
 
 ### Control Flow, Exceptions and Dataflow
@@ -54,19 +54,19 @@ Extensions listed in the Binary Ninja community catalog install from the Extensi
 - [NT Native Types](https://github.com/y637F9QQ2x/nt-types) - Windows PEB/TEB/PE header types, ntdll prototypes and FS/GS access annotation
 - [Struct Merge](https://github.com/y637F9QQ2x/struct-merge) - Merge duplicate structs with conflict resolution
 - [Quick Rename](https://github.com/y637F9QQ2x/quick-rename) - Deterministic rule-based variable naming
-- [Enum Forge](https://github.com/y637F9QQ2x/enum-forge) - Synthesize and apply an enum from the constants a variable is switched, compared, bit-tested or assigned
+- [Enum Forge](https://github.com/y637F9QQ2x/enum-forge) - Synthesize and apply an enum from the constants a variable is switched on, compared with, bit-tested against or assigned
 - [Qt Metadata Recovery](https://github.com/y637F9QQ2x/qt-meta) - Recover Qt moc metadata (classes, signals, slots, properties, enums) from Qt5/Qt6 binaries without RTTI
-- [Protobuf Descriptor Recovery](https://github.com/y637F9QQ2x/proto-recover) - Recover embedded protobuf descriptors into .proto files and label the generated tables and message code
+- [Protobuf Descriptor Recovery](https://github.com/y637F9QQ2x/proto-recover) - Recover embedded protobuf descriptors into .proto files and label the generated descriptor tables and message code
 - [BTF Type Import](https://github.com/y637F9QQ2x/btf-import) - Import Linux BTF types, prototypes and variables
 - [Symbolic Constants](https://github.com/y637F9QQ2x/symbolic-constants) - Name constants with #define and enum names
 - [VTable Hunter](https://github.com/y637F9QQ2x/vtable-hunter) - Find and type C++ vtables without RTTI
 
 ### Search, Coverage and Navigation
 
-- [Deep Search](https://github.com/y637F9QQ2x/deep-search) - Hex, YARA, regex, text, integer and IL/Pseudo C search with clickable reports
+- [Deep Search](https://github.com/y637F9QQ2x/deep-search) - Hex, YARA, regex, text, integer and IL search
 - [Xref Inspector](https://github.com/y637F9QQ2x/xref-inspector) - Cross-references classified by access type
 - [Coverage Explorer](https://github.com/y637F9QQ2x/coverage-explorer) - Code coverage overlay with set algebra
-- [Tenet Trace Explorer](https://github.com/y637F9QQ2x/trace-replay) - Load and explore Tenet-format execution traces: timeline, register/memory state, prev/next memory access
+- [Tenet Trace Explorer](https://github.com/y637F9QQ2x/trace-replay) - Load and explore Tenet-format execution traces (timeline scrubbing, register/memory state, prev/next memory access)
 - [Byte Atlas](https://github.com/y637F9QQ2x/byte-atlas) - Hilbert curve and entropy binary visualization
 
 ### Packers, Containers and PE Recovery
@@ -79,13 +79,12 @@ Extensions listed in the Binary Ninja community catalog install from the Extensi
 - [Kernel Image Loader](https://github.com/y637F9QQ2x/kernel-image-loader) - Load raw Linux kernel images with kallsyms names
 - [RAM Init Recovery](https://github.com/y637F9QQ2x/ram-init-recover) - Rebuild initialized RAM from startup init tables
 
-### Anti-Analysis, Drivers and Heap
+### Anti-Analysis and Heap
 
 - [Anti-Analysis Seeker](https://github.com/y637F9QQ2x/anti-analysis-seeker) - Detect anti-debug, anti-VM and anti-sandbox checks
-- [Driver Triage](https://github.com/y637F9QQ2x/driver-triage) - Recovers WDM/KMDF dispatch routines and IOCTL codes and flags IOCTL risks
 - [Heap Lens](https://github.com/y637F9QQ2x/heap-lens) - glibc heap analyzer: chunks, arenas, tcache, free lists and corruption checks
 
-### Patching, Productivity and Workflow
+### Patching and Session Tools
 
 - [Patch Ledger](https://github.com/y637F9QQ2x/patch-ledger) - Track, group, toggle and export byte patches
 - [Quick Actions](https://github.com/y637F9QQ2x/quick-actions) - Cycle constant displays, edit constants, step through variable uses
@@ -111,8 +110,9 @@ Extensions listed in the Binary Ninja community catalog install from the Extensi
 
 ### Kernel, Drivers and IOCTL
 
+- [Driver Triage](https://github.com/y637F9QQ2x/driver-triage) - Recovers WDM/KMDF dispatch routines and IOCTL codes and flags IOCTL risks
 - [User-Buffer Double-Fetch Finder](https://github.com/y637F9QQ2x/double-fetch-userbuffer) - Find user-buffer double-fetch (validate-then-reopen) bugs
-- [IOCTL Access-Effect Divergence](https://github.com/y637F9QQ2x/ioctl-access-effect-divergence) - Find IOCTLs whose access is weaker than effect
+- [IOCTL Access-Effect Divergence](https://github.com/y637F9QQ2x/ioctl-access-effect-divergence) - Find IOCTLs that require less access than they use
 - [Access-Mode-Mismatch Pairing](https://github.com/y637F9QQ2x/ioctl-amm-pairing) - Find access-mode-mismatch LPE pairings in drivers
 - [IOCTL State Sequencing](https://github.com/y637F9QQ2x/ioctl-state-sequence) - Find privileged IOCTL handlers reachable with a required gate state unset
 - [Mini-Filter Forced-Access-Check Omission](https://github.com/y637F9QQ2x/minifilter-forced-access) - Find mini-filter forced-access-check omissions
