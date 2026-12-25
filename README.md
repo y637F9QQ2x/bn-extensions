@@ -1,10 +1,10 @@
 # Binary Ninja Extensions
 
-A suite of 83 open-source **Binary Ninja extensions** (plugins) for reverse engineering and binary analysis. Every extension lives in its own repository, is independently installable, and is released under the MIT License.
+A suite of 83 open-source Binary Ninja extensions (plugins) for reverse engineering and binary analysis. Each extension lives in its own repository and is installable on its own.
 
 ## Install
 
-Install any extension from the Binary Ninja **Extension Manager** (`Plugins > Manage Extensions`), or clone its repository into your Binary Ninja user plugins folder.
+Extensions listed in the Binary Ninja community catalog install from the Extension Manager (`Plugins > Manage Extensions`). Every extension can also be installed by cloning its repository into your Binary Ninja user plugins folder.
 
 ## Extensions
 
@@ -132,6 +132,6 @@ Install any extension from the Binary Ninja **Extension Manager** (`Plugins > Ma
 
 ## License
 
-Each extension is independently licensed under the MIT License.
+Each extension has its own LICENSE file: MIT, except UPX Unpacker (GPL-2.0-or-later).
 
 Copyright (c) 2026 Kazuma Matsumoto
