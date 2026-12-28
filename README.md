@@ -1,6 +1,6 @@
 # Binary Ninja Extensions
 
-A suite of 83 open-source Binary Ninja extensions (plugins) for reverse engineering and binary analysis. Each extension lives in its own repository and is installable on its own.
+A suite of 84 open-source Binary Ninja extensions (plugins) for reverse engineering and binary analysis. Each extension lives in its own repository and is installable on its own.
 
 ## Install
 
@@ -26,6 +26,7 @@ Extensions listed in the Binary Ninja community catalog install from the Extensi
 - [Magic Strings Namer](https://github.com/y637F9QQ2x/magic-strings) - Name functions from debug and log strings
 - [Main Finder](https://github.com/y637F9QQ2x/entry-finder) - Find main, WinMain, DllMain and DriverEntry
 - [Symbol Exporter](https://github.com/y637F9QQ2x/symbol-exporter) - Export names and types as ELF/DWARF symbols
+- [PDB Export](https://github.com/y637F9QQ2x/pdb-export) - Export names, types and prototypes as a matched PDB
 - [Symbol Map Import](https://github.com/y637F9QQ2x/map-import) - Import linker maps and text symbol lists
 - [JNI Native Map](https://github.com/y637F9QQ2x/jni-natives) - Map Java native methods to their JNI functions
 - [Function Start Patterns](https://github.com/y637F9QQ2x/func-patterns) - Find function starts with Ghidra bit patterns
