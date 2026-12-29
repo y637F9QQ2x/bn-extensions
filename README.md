@@ -1,6 +1,6 @@
 # Binary Ninja Extensions
 
-A suite of 84 open-source Binary Ninja extensions (plugins) for reverse engineering and binary analysis. Each extension lives in its own repository and is installable on its own.
+A suite of 81 open-source Binary Ninja extensions (plugins) for reverse engineering and binary analysis. Each extension lives in its own repository and is installable on its own.
 
 ## Install
 
@@ -95,7 +95,6 @@ Extensions listed in the Binary Ninja community catalog install from the Extensi
 
 ### RPC, ALPC and COM
 
-- [ALPC Attribute Mask Trust Audit](https://github.com/y637F9QQ2x/alpc-attribute-mask-trust) - Audit ALPC message-attribute mask trust
 - [Custom ALPC Dispatcher Impersonation Gap](https://github.com/y637F9QQ2x/alpc-custom-dispatcher-impgap) - Per-function impersonation-gap verdict for custom ALPC dispatchers
 - [Coercion Gadget Finder](https://github.com/y637F9QQ2x/coercion-gadget-finder) - Per-opnum RPC forced-authentication coercion-gadget verdict
 - [COM MTA Shared-State Race Finder](https://github.com/y637F9QQ2x/com-mta-race) - Rank thread-unsafe method pairs of a COM coclass
@@ -112,10 +111,8 @@ Extensions listed in the Binary Ninja community catalog install from the Extensi
 ### Kernel, Drivers and IOCTL
 
 - [Driver Triage](https://github.com/y637F9QQ2x/driver-triage) - Recovers WDM/KMDF dispatch routines and IOCTL codes and flags IOCTL risks
-- [User-Buffer Double-Fetch Finder](https://github.com/y637F9QQ2x/double-fetch-userbuffer) - Find user-buffer double-fetch (validate-then-reopen) bugs
 - [IOCTL Access-Effect Divergence](https://github.com/y637F9QQ2x/ioctl-access-effect-divergence) - Find IOCTLs that require less access than they use
 - [Access-Mode-Mismatch Pairing](https://github.com/y637F9QQ2x/ioctl-amm-pairing) - Find access-mode-mismatch LPE pairings in drivers
-- [IOCTL State Sequencing](https://github.com/y637F9QQ2x/ioctl-state-sequence) - Find privileged IOCTL handlers reachable with a required gate state unset
 - [Mini-Filter Forced-Access-Check Omission](https://github.com/y637F9QQ2x/minifilter-forced-access) - Find mini-filter forced-access-check omissions
 - [Ob-Handle AccessMode Confusion](https://github.com/y637F9QQ2x/ob-handle-accessmode-confusion) - Find Ob-handle AccessMode KernelMode confusions
 
