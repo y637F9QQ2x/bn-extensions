@@ -1,6 +1,6 @@
 # Binary Ninja Extensions
 
-A suite of 89 open-source Binary Ninja extensions (plugins) for reverse engineering and binary analysis. Each extension lives in its own repository and is installable on its own.
+A suite of 94 open-source Binary Ninja extensions (plugins) for reverse engineering and binary analysis. Each extension lives in its own repository and is installable on its own.
 
 ## Install
 
@@ -34,6 +34,8 @@ Extensions listed in the Binary Ninja community catalog install from the Extensi
 - [Nuitka Program Recovery](https://github.com/y637F9QQ2x/nuitka-recover) - Decode Nuitka constants and name module code
 - [.NET ReadyToRun Symbols](https://github.com/y637F9QQ2x/dotnet-r2r-symbols) - Name native code in .NET ReadyToRun and C++/CLI
 - [DWARF Source Lines](https://github.com/y637F9QQ2x/source-line-map) - Annotate addresses with DWARF source file:line
+- [NativeAOT Method Map](https://github.com/y637F9QQ2x/nativeaot-method-map) - Name .NET NativeAOT methods from the method map
+- [Rust Metadata Recover](https://github.com/y637F9QQ2x/rust-recover) - Recover Rust strings, panic sites and crates
 
 ### Strings and Indicators
 
@@ -43,6 +45,7 @@ Extensions listed in the Binary Ninja community catalog install from the Extensi
 - [Network Order Constants](https://github.com/y637F9QQ2x/net-order) - Render network-byte-order integer constants as htons()/htonl()/inet_addr() via a type-driven ConstantRenderer
 - [Crypto Finder](https://github.com/y637F9QQ2x/crypto-finder) - Find crypto algorithms by their constants
 - [Key Material Finder](https://github.com/y637F9QQ2x/key-material-finder) - Find embedded keys, certificates and key blobs
+- [Resource ID Xrefs](https://github.com/y637F9QQ2x/resource-id-xrefs) - Link resource ID call sites to resource text
 
 ### Control Flow, Exceptions and Dataflow
 
@@ -86,6 +89,7 @@ Extensions listed in the Binary Ninja community catalog install from the Extensi
 - [Kernel Image Loader](https://github.com/y637F9QQ2x/kernel-image-loader) - Load raw Linux kernel images with kallsyms names
 - [RAM Init Recovery](https://github.com/y637F9QQ2x/ram-init-recover) - Rebuild initialized RAM from startup init tables
 - [Linux eBPF Architecture](https://github.com/y637F9QQ2x/arch-linux-ebpf) - Disassemble and lift Linux kernel eBPF objects
+- [ARM64X Hybrid Map](https://github.com/y637F9QQ2x/arm64x-views) - Map ARM64EC and ARM64X code ranges and thunks
 
 ### Anti-Analysis and Heap
 
@@ -123,6 +127,7 @@ Extensions listed in the Binary Ninja community catalog install from the Extensi
 - [Mini-Filter Forced-Access-Check Omission](https://github.com/y637F9QQ2x/minifilter-forced-access) - Find mini-filter forced-access-check omissions
 - [Ob-Handle AccessMode Confusion](https://github.com/y637F9QQ2x/ob-handle-accessmode-confusion) - Find Ob-handle AccessMode KernelMode confusions
 - [Kernel Callback Inventory](https://github.com/y637F9QQ2x/kernel-callback-inventory) - List callbacks a Windows driver registers
+- [ETW Trace Binder](https://github.com/y637F9QQ2x/etw-trace-binder) - Bind ETW event metadata to event-write call sites
 
 ### Impersonation, Trust and Confused Deputies
 
