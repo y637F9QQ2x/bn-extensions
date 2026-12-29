@@ -1,6 +1,6 @@
 # Binary Ninja Extensions
 
-A suite of 81 open-source Binary Ninja extensions (plugins) for reverse engineering and binary analysis. Each extension lives in its own repository and is installable on its own.
+A suite of 89 open-source Binary Ninja extensions (plugins) for reverse engineering and binary analysis. Each extension lives in its own repository and is installable on its own.
 
 ## Install
 
@@ -31,6 +31,9 @@ Extensions listed in the Binary Ninja community catalog install from the Extensi
 - [JNI Native Map](https://github.com/y637F9QQ2x/jni-natives) - Map Java native methods to their JNI functions
 - [Function Start Patterns](https://github.com/y637F9QQ2x/func-patterns) - Find function starts with Ghidra bit patterns
 - [Swift Metadata Recover](https://github.com/y637F9QQ2x/swift-recover) - Recover Swift types, fields and conformances
+- [Nuitka Program Recovery](https://github.com/y637F9QQ2x/nuitka-recover) - Decode Nuitka constants and name module code
+- [.NET ReadyToRun Symbols](https://github.com/y637F9QQ2x/dotnet-r2r-symbols) - Name native code in .NET ReadyToRun and C++/CLI
+- [DWARF Source Lines](https://github.com/y637F9QQ2x/source-line-map) - Annotate addresses with DWARF source file:line
 
 ### Strings and Indicators
 
@@ -39,6 +42,7 @@ Extensions listed in the Binary Ninja community catalog install from the Extensi
 - [IOC Harvester](https://github.com/y637F9QQ2x/ioc-harvester) - Extract and validate IOCs from binary strings
 - [Network Order Constants](https://github.com/y637F9QQ2x/net-order) - Render network-byte-order integer constants as htons()/htonl()/inet_addr() via a type-driven ConstantRenderer
 - [Crypto Finder](https://github.com/y637F9QQ2x/crypto-finder) - Find crypto algorithms by their constants
+- [Key Material Finder](https://github.com/y637F9QQ2x/key-material-finder) - Find embedded keys, certificates and key blobs
 
 ### Control Flow, Exceptions and Dataflow
 
@@ -69,6 +73,8 @@ Extensions listed in the Binary Ninja community catalog install from the Extensi
 - [Coverage Explorer](https://github.com/y637F9QQ2x/coverage-explorer) - Code coverage overlay with set algebra
 - [Tenet Trace Explorer](https://github.com/y637F9QQ2x/trace-replay) - Load and explore Tenet-format execution traces (timeline scrubbing, register/memory state, prev/next memory access)
 - [Byte Atlas](https://github.com/y637F9QQ2x/byte-atlas) - Hilbert curve and entropy binary visualization
+- [Jump Next](https://github.com/y637F9QQ2x/jump-next) - Jump to the next or previous item of a kind
+- [Hidden Ranges](https://github.com/y637F9QQ2x/hidden-ranges) - Collapse address ranges into one summary line
 
 ### Packers, Containers and PE Recovery
 
@@ -79,6 +85,7 @@ Extensions listed in the Binary Ninja community catalog install from the Extensi
 - [Cortex-M Bring-up](https://github.com/y637F9QQ2x/cortexm-bringup) - Bring up raw Cortex-M firmware images
 - [Kernel Image Loader](https://github.com/y637F9QQ2x/kernel-image-loader) - Load raw Linux kernel images with kallsyms names
 - [RAM Init Recovery](https://github.com/y637F9QQ2x/ram-init-recover) - Rebuild initialized RAM from startup init tables
+- [Linux eBPF Architecture](https://github.com/y637F9QQ2x/arch-linux-ebpf) - Disassemble and lift Linux kernel eBPF objects
 
 ### Anti-Analysis and Heap
 
@@ -115,6 +122,7 @@ Extensions listed in the Binary Ninja community catalog install from the Extensi
 - [Access-Mode-Mismatch Pairing](https://github.com/y637F9QQ2x/ioctl-amm-pairing) - Find access-mode-mismatch LPE pairings in drivers
 - [Mini-Filter Forced-Access-Check Omission](https://github.com/y637F9QQ2x/minifilter-forced-access) - Find mini-filter forced-access-check omissions
 - [Ob-Handle AccessMode Confusion](https://github.com/y637F9QQ2x/ob-handle-accessmode-confusion) - Find Ob-handle AccessMode KernelMode confusions
+- [Kernel Callback Inventory](https://github.com/y637F9QQ2x/kernel-callback-inventory) - List callbacks a Windows driver registers
 
 ### Impersonation, Trust and Confused Deputies
 
